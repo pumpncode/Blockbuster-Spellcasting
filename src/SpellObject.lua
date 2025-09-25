@@ -19,6 +19,8 @@ Blockbuster.Spellcasting.Spell = SMODS.Center:extend({
         -- Suit2 (string)
 
     },
+    complex_recipe = {},
+    always_cast_if_unlocked = false,
     spell_class = {},
     set_card_type_badge = function(self, card, badges)
         badges[#badges+1] = create_badge(localize('k_spell'), G.C.PURPLE, G.C.WHITE, 1.2 )
@@ -30,11 +32,8 @@ Blockbuster.Spellcasting.Spell = SMODS.Center:extend({
         G.GAME.current_round.last_spell_cast.strength = strength
         if _obj and _obj.cast and type(_obj.cast) == 'function' then
             local _returnval = _obj:cast()
-            print("returnval")
-            print(_returnval)
             return _returnval
         end
-        print("got further")
         return true
     end
 })

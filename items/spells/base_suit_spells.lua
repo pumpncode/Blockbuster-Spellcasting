@@ -48,7 +48,7 @@ Blockbuster.Spellcasting.Spell {
 
         local _suit1 = pseudorandom_element(_available_suits, pseudoseed("bb_wildspell_wild"))
         local _suit2 = pseudorandom_element(_available_suits, pseudoseed("bb_wildspell_wild"))
-        local _spellkey = Blockbuster.Spelltable[_suit1][_suit2]
+        local _spellkey = Blockbuster.SuitSpelltable[_suit1][_suit2]
         return Blockbuster.cast_spell(_spellkey, strength)
     end
 }
@@ -102,7 +102,7 @@ Blockbuster.Spellcasting.Spell {
 
         local _suit1 = "Hearts"
         local _suit2 = pseudorandom_element(_available_suits, pseudoseed("bb_wildspell_wild"))
-        local _spellkey = Blockbuster.Spelltable[_suit1][_suit2]
+        local _spellkey = Blockbuster.SuitSpelltable[_suit1][_suit2]
         return Blockbuster.cast_spell(_spellkey, strength)
     end
 }
@@ -156,7 +156,7 @@ Blockbuster.Spellcasting.Spell {
 
         local _suit1 = "Diamonds"
         local _suit2 = pseudorandom_element(_available_suits, pseudoseed("bb_wildspell_wild"))
-        local _spellkey = Blockbuster.Spelltable[_suit1][_suit2]
+        local _spellkey = Blockbuster.SuitSpelltable[_suit1][_suit2]
         return Blockbuster.cast_spell(_spellkey, strength)
     end
 }
@@ -210,7 +210,7 @@ Blockbuster.Spellcasting.Spell {
 
         local _suit1 = "Clubs"
         local _suit2 = pseudorandom_element(_available_suits, pseudoseed("bb_wildspell_wild"))
-        local _spellkey = Blockbuster.Spelltable[_suit1][_suit2]
+        local _spellkey = Blockbuster.SuitSpelltable[_suit1][_suit2]
         return Blockbuster.cast_spell(_spellkey, strength)
     end
 }
@@ -264,7 +264,7 @@ Blockbuster.Spellcasting.Spell {
 
         local _suit1 = "Spades"
         local _suit2 = pseudorandom_element(_available_suits, pseudoseed("bb_wildspell_wild"))
-        local _spellkey = Blockbuster.Spelltable[_suit1][_suit2]
+        local _spellkey = Blockbuster.SuitSpelltable[_suit1][_suit2]
         return Blockbuster.cast_spell(_spellkey, strength)
     end
 }

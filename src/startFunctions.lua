@@ -23,5 +23,8 @@ Game.init_game_object = function(self)
         -- should be {spell_key = KEY, strength = STRENGTH}
     }
 
+    ret.unlocked_spell_keys = {
+    }
+
     return ret
 end

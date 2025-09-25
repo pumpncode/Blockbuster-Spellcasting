@@ -125,10 +125,18 @@ return {
                     "by {C:attention}#1#%"
                 }
             },
-            spell_EyeOfAgamoto = {
-                name = "The Eye of Agamotto",
+
+            spell_fireball = {
+                name = "Fireball",
                 text = {
-                    "Gain {C:chips}2 Hands{}"
+                    "Testing"
+                }
+            },
+
+            spell_blizzard = {
+                name = "Ice Blast",
+                text = {
+                    "Testing"
                 }
             },
         },

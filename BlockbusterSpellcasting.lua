@@ -18,8 +18,9 @@ Blockbuster.Spellcasting.disabledCounters = {
 local atlases = 
 {
     {'modicon', 32, 32, 'modicon.png'},
-    {'suit_spells', 71, 95, 'suit_spells.png'},
-    {'deck', 71, 95, 'kino_backs.png'}
+    {'suit_spells', 71, 95, 'blockbuster_spells.png'},
+    {'deck', 71, 95, 'kino_backs.png'},
+    {'non_suit_spells', 71, 95, 'non_suit_spells.png'}
 }
 
 for _index, _object in ipairs(atlases) do
@@ -58,6 +59,18 @@ end
 for _key, _object in pairs(Blockbuster.Spellcasting.Spells) do
     if #_object.suit_recipe == 2 then
         Blockbuster.subscribe_spell_to_suits(_object.key, _object.suit_recipe[1], _object.suit_recipe[2])
+    end
+
+    if #_object.spell_class > 0 then
+        Blockbuster.subscribe_spell_to_spelltable(_object.key, _object.spell_class)
+    end
+
+    if #_object.complex_recipe > 0 then
+        Blockbuster.subscribe_spell_to_spelltable(_object.key, {"complex_recipe"})
+    end
+
+    if _object.always_cast_if_unlocked then
+        Blockbuster.subscribe_spell_to_always_cast_table(_object.key, _object.always_cast_if_unlocked)
     end
 end
 

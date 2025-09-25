@@ -2,7 +2,7 @@ Blockbuster.create_overylay_spell_showcase = function()
 
 local _pool = {}
 for i, v in pairs(Blockbuster.Spellcasting.Spells) do
-    if not v.no_collection then
+    if not v.no_collection and #v.suit_recipe == 2 then
         _pool[#_pool + 1] = v
     end
 end

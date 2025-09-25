@@ -15,7 +15,6 @@ SMODS.Back {
                 local _result = Blockbuster.cast_spell_using_recipe(context.other_card, G.hand.cards)
                 -- card_eval_status_text(context.other_card, 'extra', nil, nil, nil,
                 -- { message = localize('k_spell_cast'), colour = G.C.PURPLE })
-                print(_result)
                 return _result
             end
         end
