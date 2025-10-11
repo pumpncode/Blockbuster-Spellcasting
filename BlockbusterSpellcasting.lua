@@ -9,11 +9,6 @@ Blockbuster.Spellcasting.mod_dir = ''..SMODS.current_mod.path
 Blockbuster.Spellcasting_config = SMODS.current_mod.config
 
 
-
-Blockbuster.Spellcasting.disabledCounters = {
-    
-}
-
 -- Read in Atlases
 local atlases = 
 {
@@ -33,7 +28,7 @@ for _index, _object in ipairs(atlases) do
 end
 
 -- Read in Files
-function Blockbuster.Spellcasting.load_file(file_address)
+function Blockbuster.load_file(file_address)
     local helper, load_error = SMODS.load_file(file_address)
     if load_error then
         sendDebugMessage ("The error is: "..load_error)
@@ -51,26 +46,10 @@ local _list_of_folders = {
 for _index, _folder in ipairs(_list_of_folders) do
     local files = NFS.getDirectoryItems(Blockbuster.Spellcasting.mod_dir .. _folder)
     for _, _filename in ipairs(files) do
-        Blockbuster.Spellcasting.load_file(_folder .. "/" .. _filename)
+        Blockbuster.load_file(_folder .. "/" .. _filename)
     end
 end
 
 -- Register spells to the spelltable
-for _key, _object in pairs(Blockbuster.Spellcasting.Spells) do
-    if #_object.suit_recipe == 2 then
-        Blockbuster.subscribe_spell_to_suits(_object.key, _object.suit_recipe[1], _object.suit_recipe[2])
-    end
 
-    if #_object.spell_class > 0 then
-        Blockbuster.subscribe_spell_to_spelltable(_object.key, _object.spell_class)
-    end
-
-    if #_object.complex_recipe > 0 then
-        Blockbuster.subscribe_spell_to_spelltable(_object.key, {"complex_recipe"})
-    end
-
-    if _object.always_cast_if_unlocked then
-        Blockbuster.subscribe_spell_to_always_cast_table(_object.key, _object.always_cast_if_unlocked)
-    end
-end
 

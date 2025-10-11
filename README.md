@@ -5,10 +5,10 @@ Blockbuster is a series of API mods that offer features from the Balatro Goes Ki
 Blockbuster Mods:
 - Balatro Goes Kino (Source Content mod)
 - [Blockbuster: Counters ](https://github.com/icyethics/Blockbuster-Counters)
-- Blockbuster: Spellcasting
+- [Blockbuster: Spellcasting](https://github.com/icyethics/Blockbuster-Spellcasting)
+- [Blockbuster: Value Manipulation](https://github.com/icyethics/Blockbuster-ValueManipulation)
 - Blockbuster: Confections (Not Yet Released)
 - Blockbuster: Abduction (Not Yet Released)
-- Blockbuster: Value Manipulation (Not Yet Released)
 
 Mods that use Blockbuster: Spellcasting
 - NONE 
